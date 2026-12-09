@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.DS_Store
+output/
+app/build/
+yolo11m.pt
+*.mp4
